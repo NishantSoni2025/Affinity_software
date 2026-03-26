@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mobile App Development</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+
+<div class="logo">
+    <a href="index.html">
+        <img src="nlogo.png" style="height: 90px;" alt="logo">
+    </a>
+</div>
+
+
+<ul class="menu">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li class="dropdown">
+    <a href="service.html">Service</a>
+
+    <ul class="dropdown-menu">
+        <li><a href="web_develop.html">Web Development</a></li>
+        <li><a href="app.html">App Development</a></li>
+        <li><a href="product.html">AI Development</a></li>
+        <li><a href="ux.html">UI / UX Design</a></li>
+        <li><a href="ml_engineer.html">ML Engineer</a></li>
+    </ul>
+</li>
+<li><a href="product.html">AI Development</a></li>
+<li><a href="blogs.html">Blogs</a></li>
+</ul>
+
+<button class="contact-btn"><a href="contact.html">Contact Us</a></button>
+
+</header>
+
+
+
+<!-- HERO SECTION -->
+<section class="mobile-hero">
+
+<div class="mobile-image animate">
+  <img src="Image/about.jpg">
+</div>
+  <div class="mobile-content">
+    <h1>Mobile App Development</h1>
+    <p>
+      We empower businesses to build powerful and user-friendly mobile applications 
+      using cutting-edge technologies for seamless performance and exceptional user experience.
+    </p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="mobile-services">
+  <h2>Our Mobile App Solutions</h2>
+
+  <div class="service-container">
+    <div class="service-card">
+      <h3>Android Development</h3>
+      <p>High-performance Android apps with modern UI and scalable architecture.</p>
+    </div>
+
+    <div class="service-card">
+      <h3>iOS Development</h3>
+      <p>Elegant and secure iOS applications designed for premium user experience.</p>
+    </div>
+
+    <div class="service-card">
+      <h3>Cross Platform</h3>
+      <p>Build apps for both Android & iOS using React Native & Flutter.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="mobile-features">
+
+  <h2 class="section-title" style="color: white;">Why Choose Us</h2>
+  <p class="section-subtitle">
+    We deliver high-quality, scalable and secure digital solutions 
+    tailored for your business growth.
+  </p>
+
+  <div class="feature-container">
+
+    <div class="feature-card">
+      <div class="icon">⚡</div>
+      <h3>High Performance</h3>
+      <p>
+        Our applications are optimized for speed and performance,
+        ensuring smooth user experience across all devices.
+      </p>
+    </div>
+
+    <div class="feature-card">
+      <div class="icon">🔒</div>
+      <h3>Secure Solutions</h3>
+      <p>
+        We follow industry-level security standards to keep your
+        data safe and protected at all times.
+      </p>
+    </div>
+
+    <div class="feature-card">
+      <div class="icon">📱</div>
+      <h3>Responsive Design</h3>
+      <p>
+        Fully responsive UI that works perfectly on mobile,
+        tablet, and desktop devices.
+      </p>
+    </div>
+
+    <div class="feature-card">
+      <div class="icon">☁️</div>
+      <h3>Cloud Integration</h3>
+      <p>
+        Seamless cloud integration for better scalability,
+        storage and real-time performance.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CTA -->
+<section class="mobile-cta">
+  <h2>Ready to Build Your App?</h2>
+  <p>Let's turn your idea into a powerful mobile application.</p>
+  <!-- <button class="mobile-btn">Contact Us</button> -->
+</section>
+
+<footer class="footer">
+
+<div class="footer-top">
+
+    <!-- Logo + About -->
+    <div class="footer-box">
+        <img src="logo.png" style="height: 300px; width: 300px; margin-top:-30px;" class="footer-logo">
+        <!-- <h2>AFFINITY SOFTWARE</h2>
+        <span>Solution Private Limited</span>
+
+        <p>
+            We build scalable software, AI solutions and digital products 
+            to help businesses grow faster.
+        </p> -->
+    </div>
+
+    <!-- Links -->
+    <div class="footer-box">
+        <h3>Company</h3>
+        <ul>
+           <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+            <li><a href="product.html">AI Development</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-box">
+        <h3>Services</h3>
+        <ul>
+            <li><a href="web_develop.html">Web Development</a></li>
+            <li><a href="app.html">App Development</a></li>
+            <li><a href="product.html">AI Development</a></li>
+            <li><a href="ux.html">UI/UX Design</a></li>
+            <li><a href="ml_engineer.html">ML Engineer</a></li>
+        </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-box">
+        <h3>Contact</h3>
+        <p style="line-height: 1.5;">📍2-16-7/2, Flat No.504<br>
+          Sirangu St, Venkata Nagar,<br>
+          Bhaskarnagar, East Godavari,<br>
+          Kakinada (Urban), Andhra Pradesh,<br>
+          India - 533003,<br><br>
+        📧  Connect@affitechsol.in
+        </p>
+    </div>
+
+</div>
+
+<div class="footer-bottom">
+    © 2026: AFFINITY SOFTWARE SOLUTION PRIVATE LIMITED
+</div>
+
+</footer>
+<script src="index.js"></script>
+
+<script>
+const elements = document.querySelectorAll('.animate');
+
+window.addEventListener('scroll', () => {
+  elements.forEach(el => {
+    const position = el.getBoundingClientRect().top;
+    const screenHeight = window.innerHeight;
+
+    if(position < screenHeight - 100){
+      el.classList.add('show');
+    }
+  });
+});
+</script>
+</body>
+</html>
